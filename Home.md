@@ -1,5 +1,5 @@
 <p align = "center">
-<img alt="Sym" src="https://raw.githubusercontent.com/zq33/TP/master/%E6%96%B0%E5%BB%BA%E6%96%87%E4%BB%B6%E5%A4%B9/LOGO%E5%9B%BE%E6%A0%870.png">
+<img alt="Sym" src="https://raw.githubusercontent.com/zq33/TP/master/%E9%A6%96%E9%A1%B5%E8%AF%B4%E6%98%8E/GOAi.png">
 <br><br>
 下一代的社区系统，为未来而构建
 <br><br>
