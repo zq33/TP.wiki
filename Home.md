@@ -5,7 +5,7 @@
 <br><br>
 <a title="Build Status" target="_blank"><img src="https://img.shields.io/badge/build-passing-brightgreen.svg"></a>
 <a title="Code Size" target="_blank"><img src="https://img.shields.io/badge/code%20size-7M-important.svg"></a>
-<a title="AGPLv3" target="_blank"><img src="https://img.shields.io/badge/license-ACPLv3-green.svg"></a>
+<a title="AGPLv3" target="_blank"><img src="https://img.shields.io/badge/license-AGPLv3-green.svg"></a>
 <a title="Releases" target="_blank"><img src="https://img.shields.io/badge/release-V0.1-yellow.svg"></a>
 <a title="Downloads" target="_blank"><img src="https://img.shields.io/badge/downloads-342total-blue.svg"></a>
 </p>
