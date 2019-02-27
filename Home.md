@@ -40,8 +40,8 @@ GOAi 系统是一款基于JAVA的开源量化交易系统，起源于公司自�
 * 图表及收益取线的支持
 ## 界面
 ## 文档
-* [API 接口文档]()
-* [telegram 通知配置说明]()
+* [API 接口文档](https://github.com/goaiquant/GOAi/wiki/GOAi-API-接口文档)
+* [telegram 通知配置说明](https://github.com/goaiquant/GOAi/wiki/电报通知配置方法)
 ## 授权
 * 个人版：使用 AGPLv3 开源，如果你选择使用个人版，则必须完全遵守 AGPLv3 的相关条款
 
