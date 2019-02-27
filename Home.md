@@ -7,7 +7,7 @@
 <a title="Code Size" target="_blank" href="https://github.com/b3log/symphony"><img src="https://img.shields.io/badge/code%20size-7MB-brightgreen.svg"></a>
 <a title="AGPLv3" target="_blank" href="https://www.gnu.org/licenses/agpl-3.0.txt"><img src="https://img.shields.io/badge/license-AGPLv3-blueviolet.svg"></a>
 <a title="Releases" target="_blank" href="https://github.com/b3log/symphony/releases"><img src="https://img.shields.io/badge/release-V0.1-9cf.svg"></a>
-<a title="Downloads" target="_blank" href="https://github.com/b3log/symphony/releases"><img src="https://img.shields.io/github/downloads/b3log/symphony/total.svg?style=flat-square"></a>
+<a title="Downloads" target="_blank" href="https://github.com/b3log/symphony/releases"><img src="https://img.shields.io/badge/downloads-342total-blue.svg"></a>
 </p>
 
 ## 简介
