@@ -39,8 +39,16 @@ GOAi 系统是一款基于JAVA的开源量化交易系统，起源于公司自�
 * 回测系统的实现
 * 图表及收益取线的支持
 ## 界面
-**首页**
+**登录页**
 ![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/%E9%A1%B5%E9%9D%A21.png)
+**首页**
+![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/%E9%A1%B5%E9%9D%A22.png)
+**实例管理**
+![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/%E9%A1%B5%E9%9D%A23.png)
+**策略管理**
+![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/%E9%A1%B5%E9%9D%A24.png)
+**交易所管理**
+![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/%E9%A1%B5%E9%9D%A25.png)
 ## 文档
 * [API 接口文档](https://github.com/goaiquant/GOAi/wiki/GOAi-API-接口文档)
 * [telegram 通知配置说明](https://github.com/goaiquant/GOAi/wiki/电报通知配置方法)
@@ -49,5 +57,7 @@ GOAi 系统是一款基于JAVA的开源量化交易系统，起源于公司自�
 
 公众号的作用：
 * 了解最新产品动态，听策略大师、开发小哥、设计妹子吐槽吹水。
+**登录页**
+![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/%E4%BA%8C%E7%BB%B4%E7%A0%81-1.png)
 
 
