@@ -67,9 +67,6 @@ GOAi 系统是一款基于JAVA的开源量化交易系统，起源于公司自�
 
 公众号的作用：
 * 了解最新产品动态，听策略大师、开发小哥、设计妹子吐槽吹水。
-
-**登录页**
-
 ![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/%E4%BA%8C%E7%BB%B4%E7%A0%81-1.png)
 
 
