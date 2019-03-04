@@ -1,7 +1,7 @@
 <p align = "center">
 <img alt="Sym" src="https://raw.githubusercontent.com/zq33/TP/master/%E9%A6%96%E9%A1%B5%E8%AF%B4%E6%98%8E/GOAi.png">
 <br><br>
-下一代的社区系统，为未来而构建
+** 下一代的社区系统，为未来而构建 **
 <br><br>
 <a title="Build Status" target="_blank"><img src="https://img.shields.io/badge/build-passing-brightgreen.svg"></a>
 <a title="Code Size" target="_blank"><img src="https://img.shields.io/badge/code%20size-7M-important.svg"></a>
