@@ -46,19 +46,20 @@ GOAi 系统是一款基于JAVA的开源量化交易系统，起源于公司自�
 
 **首页**
 
-![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/%E9%A1%B5%E9%9D%A22.png)
+![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/2.png)
 
 **实例管理**
 
-![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/%E9%A1%B5%E9%9D%A23.png)
+![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/%E5%9C%A8%E7%BA%BF%E9%85%8D%E7%BD%AE.png)
+![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/%E6%9C%AC%E5%9C%B0%E9%85%8D%E7%BD%AE.png)
 
 **策略管理**
 
-![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/%E9%A1%B5%E9%9D%A24.png)
+![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/%E7%AD%96%E7%95%A5%E7%AE%A1%E7%90%86.png)
 
 **交易所管理**
 
-![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/%E9%A1%B5%E9%9D%A25.png)
+![index](https://raw.githubusercontent.com/zq33/TP/master/%E9%A1%B5%E9%9D%A2%E6%88%AA%E5%9B%BE/%E4%BA%A4%E6%98%93%E6%89%80%E7%AE%A1%E7%90%86.png)
 ## 文档
 * [API 接口文档](https://github.com/goaiquant/GOAi/wiki/GOAi-API-接口文档)
 * [telegram 通知配置说明](https://github.com/goaiquant/GOAi/wiki/电报通知配置方法)
